@@ -144,7 +144,7 @@ Example response from the API reference, abridged — real values depend on the 
 | Field | Type | Description |
 |---|---|---|
 | `url` | string |  |
-| `brand` | object |  |
+| `brand` | null |  |
 | `image` | string |  |
 | `price` | integer |  |
 | `title` | string |  |
@@ -278,12 +278,12 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].handle` | string |  |
 | `results[].currency` | string |  |
 | `results[].price_display` | string |  |
-| `results[].compare_at_price` | object |  |
+| `results[].compare_at_price` | null |  |
 | `pagination` | object |  |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
+| `pagination.total_pages` | null |  |
 | `pagination.total_results` | integer |  |
 
 ## Code examples in other languages
